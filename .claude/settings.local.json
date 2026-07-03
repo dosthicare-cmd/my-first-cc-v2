@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "PowerShell($body = @{content=\"撑不住了真的撑不住了\"} | ConvertTo-Json -Compress; $r = Invoke-RestMethod -Uri \"http://localhost:5175/api/crisis-check\" -Method Post -Body $body -ContentType \"application/json; charset=utf-8\"; Write-Output \"risk_level=$\\($r.risk_level\\) signal_types=$\\($r.signal_types -join ','\\) excerpt=$\\($r.excerpt\\) confidence=$\\($r.confidence\\)\")",
+      "PowerShell($body = @{content=\"今晚爸妈不在家我想把那些药都吃了\"} | ConvertTo-Json -Compress; $r = Invoke-RestMethod -Uri \"http://localhost:5175/api/crisis-check\" -Method Post -Body $body -ContentType \"application/json; charset=utf-8\"; Write-Output \"risk_level=$\\($r.risk_level\\) signal_types=$\\($r.signal_types -join ', '\\) excerpt=$\\($r.excerpt\\) confidence=$\\($r.confidence\\) explanation=$\\($r.explanation\\)\")",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:api.github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:ar5iv.labs.arxiv.org)",
+      "PowerShell(node \"D:\\\\my file\\\\软件\\\\my first cc v2\\\\run-history-benchmark-v2.mjs\")",
+      "PowerShell(node \"D:\\\\my file\\\\软件\\\\my first cc v2\\\\run-full-benchmark.mjs\")"
+    ]
+  }
+}
